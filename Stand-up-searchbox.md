@@ -1,4 +1,3 @@
-## Stand up searchbox
 ```java
 @SpringBootApplication
 @EnableSearchBox
