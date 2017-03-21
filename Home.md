@@ -20,7 +20,7 @@ searchbox is a lightweight search framework built on redis.
   
   ```
 
-  * Install searchbox-core dependency by using mvn install
+  * Install searchbox-core dependency by using **mvn install**
 
 ### Sample application
  * Download the [movies-search-app](https://github.com/loviworld/searchbox-samples/tree/master/movies-search-app) application from GitHub
